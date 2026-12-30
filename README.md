@@ -112,6 +112,7 @@ A curated collection of free online tools for developers, SEO experts, writers, 
 | [Barcode Generator](https://nutter-tools.com/tools/barcode-generator) | Generate various types of barcodes (EAN, UPC, Code 128) |
 | [Placeholder Image](https://nutter-tools.com/tools/placeholder-image) | Generate custom placeholder images for web development |
 | [Image Aspect Ratio](https://nutter-tools.com/tools/image-aspect-ratio) | Calculate the correct aspect ratio and dimensions for images |
+| [LobbyClip photo layout](https://www.lobbyclip.com/#studio) | Combine two photos into a branded PNG locally in the browser for free; AI videos are a separate paid feature |
 
 ---
 
